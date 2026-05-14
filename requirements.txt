@@ -1,0 +1,11 @@
+
+streamlit
+python-chess
+flask
+flask-socketio
+eventlet
+pandas
+plotly
+numpy
+scikit-learn
+requests
