@@ -4,13 +4,13 @@ import chess
 import requests
 import plotly.graph_objects as go
 
-from utils.engine_utils import (
+from engine_utils import (
     get_engine_move,
     get_top_moves,
     evaluate_position
 )
 
-from analytics.game_analytics import build_game_analysis
+from game_analytics import build_game_analysis
 
 st.set_page_config(page_title="Dynamic Multiplayer Chess", layout="wide")
 
